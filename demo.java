@@ -32,6 +32,7 @@ public class BasicCalculator {
                 if (num2 == 0) {
                     System.out.println("Division by zero is not allowed.");
                     return;
+                    
                 }
                 result = num1 / num2;
                 break;
